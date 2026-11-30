@@ -1812,6 +1812,7 @@ ai.studio
 ai2.appinventor.mit.edu
 aiailah.com
 aichatting.net
+aicu.cc
 aidc.com.tw
 aiddata.org
 aidol.asia
@@ -6503,6 +6504,7 @@ danielmessana.com
 danilo.to
 danke4china.net
 danlambaovn.blogspot.fr
+danmakus.com
 dansmovies.com
 danu.ro
 danwei.org
